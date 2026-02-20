@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant | Config</title>
+
+    <!-- tailwind and daYSIUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="container mx-auto">
+    <header>
+        <h1 class="text-6xl font-extrabold text-red-500 my-5">Plant Tracker</h1>
+        <div class="grid grid-cols-3 gap-2 mb-5">
+            <div>
+                <div class="bg-blue-200 p-6 ">
+                    <p class="text-xl">Total</p>
+                    <p id="total-count" class="text-xl">0</p>
+                </div>
+            </div>
+            <div>
+                <div class="bg-orange-200 p-6 ">
+                    <p class="text-xl">Thriv</p>
+                    <p id="thriv-count" class="text-xl">0</p>
+                </div>
+            </div>
+            <div>
+                <div class="bg-green-200 p-6 ">
+                    <p class="text-xl">Struggling</p>
+                    <p id="struggling-count" class="text-xl">0</p>
+                </div>
+            </div>
+        </div>
+        <hr>
+    </header>
+
+    <!-- main section -->
+    <section>
+        <!-- btns -->
+        <div class="flex gap-7 my-5">
+            <button onclick="toggleStyle('all-filter-btn')" id="all-filter-btn" class="btn btn-neutral">All</button>
+            <button onclick="toggleStyle('thriving-filter-btn')" id="thriving-filter-btn" class="btn btn-accent">Thriving</button>
+            <button onclick="toggleStyle('struggling-filter-btn')" id="struggling-filter-btn" class="btn btn-accent">Struggling</button>
+        </div>
+    </section>
+
+    <!-- filtered section -->
+     <section id="filtered-section" class="hidden">
+
+     </section>
+
+    <!-- main container 01 -->
+     <main id="all-card" class="space-y-4">
+        <!-- plant 01 -->
+        <div id="card" class="border-2 p-6 space-y-4">
+            <h1 class="plant-name font-bold text-2xl">Plant Name 01</h1>
+            <p class="latin">Latin Name</p>
+            <div class="flex gap-2">
+                <p class="bright bg-gray-300 p-1">Bright Indicate</p>
+                <p class="week bg-gray-300 p-1">Weekly</p>
+            </div>
+            <p class="condition">Not Applicable</p>
+            <p class="notes">New leaf unfurling by the east window.</p>
+            <div class=" flex gap-5">
+                <button class="thrivling-btn btn btn-secondary">Thriv</button>
+                <button class="struggling-btn btn btn-info">Strugle</button>
+            </div>
+        </div>
+        <!-- plant 02 -->
+        <div id="card" class="border-2 p-6 space-y-4">
+            <h1 class="plant-name font-bold text-2xl">Plant Name 02</h1>
+            <p class="latin">Latin Name</p>
+            <div class="flex gap-2">
+                <p class="bright bg-gray-300 p-1">Bright Indicate</p>
+                <p class="week bg-gray-300 p-1">Weekly</p>
+            </div>
+            <p class="condition">Not Applicable</p>
+            <p class="notes">New leaf unfurling by the east window.</p>
+            <div class=" flex gap-5">
+                <button class="thrivling-btn btn btn-secondary">Thriv</button>
+                <button class="struggling-btn btn btn-info">Strugle</button>
+            </div>
+        </div>
+        <!-- plant 03 -->
+        <div id="card" class="border-2 p-6 space-y-4">
+            <h1 class="plant-name font-bold text-2xl">Plant Name 03</h1>
+            <p class="latin">Latin Name</p>
+            <div class="flex gap-2">
+                <p class="bright bg-gray-300 p-1">Bright Indicate</p>
+                <p class="week bg-gray-300 p-1">Weekly</p>
+            </div>
+            <p class="condition">Not Applicable</p>
+            <p class="notes">New leaf unfurling by the east window.</p>
+            <div class=" flex gap-5">
+                <button class="thrivling-btn btn btn-secondary">Thriv</button>
+                <button class="struggling-btn btn btn-info">Strugle</button>
+            </div>
+        </div>
+     </main>
+
+
+     <script src="./script.js"></script>
+</body>
+
+</html>
